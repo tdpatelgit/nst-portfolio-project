@@ -259,6 +259,34 @@ main {
 
 .muted { color: var(--muted); }
 
+/* ---------- Stat strip (project cards) ---------- */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+
+.stats div {
+  padding: 10px 14px;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  background: var(--bg);
+}
+
+.stats strong {
+  display: block;
+  font-family: var(--display);
+  font-size: 1.6rem;
+  line-height: 1.1;
+  color: var(--accent);
+}
+
+.stats span {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
 /* ---------- Work log ---------- */
 #memory > p.muted {
   margin: -8px 0 20px;
