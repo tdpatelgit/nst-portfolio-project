@@ -37,11 +37,11 @@
 
       <article class="card">
         <div class="card-head">
-          <h3>Local AI Infrastructure</h3>
+          <h3>Ledger CRM</h3>
           <span class="tag">Active</span>
         </div>
-        <p>Running large language models on a Mac and on a Windows GPU workstation, and serving them to a small team of agents. Work covers memory budgets, context-length limits and concurrency tuning.</p>
-        <p class="meta">Local LLMs · Model serving · Hardware sizing</p>
+        <p>A customer-relationship and document system for an export trading business. It tracks buyers, suppliers, exporters and transporters through a sales pipeline, from quotation to proforma invoice, purchase orders, export invoice and packing list, with stock tracking and security hardening.</p>
+        <p class="meta">Python · Flask · SQLite · Layered architecture</p>
       </article>
 
       <article class="card">
@@ -53,32 +53,6 @@
         <p class="meta">Quantitative finance · Statistics · Research</p>
       </article>
 
-      <article class="card">
-        <div class="card-head">
-          <h3>Intraday Trading Research</h3>
-          <span class="tag">Research</span>
-        </div>
-        <p>Backtesting of intraday strategies, with cross-sectional sweeps and a statistical significance gate so that weak results are rejected before they are trusted.</p>
-        <p class="meta">Python · Backtesting · Statistics</p>
-      </article>
-
-      <article class="card">
-        <div class="card-head">
-          <h3>Python Coursework Contributions</h3>
-          <span class="tag">Learning</span>
-        </div>
-        <p>Documented, tested Python contributions to the open-source TheAlgorithms/Python repository, done as part of a structured course.</p>
-        <p class="meta">Python · Testing · Open source</p>
-      </article>
-
-      <article class="card">
-        <div class="card-head">
-          <h3>This Website</h3>
-          <span class="tag">Live</span>
-        </div>
-        <p>A plain HTML and CSS portfolio with no JavaScript. Work notes are summarised for public view, and details that are private or sensitive are left out.</p>
-        <p class="meta">HTML · CSS</p>
-      </article>
     </section>
 
     <section id="memory" class="section">
@@ -95,11 +69,12 @@
       </details>
 
       <details class="log">
-        <summary>Local AI Infrastructure</summary>
+        <summary>Ledger CRM</summary>
         <ul>
-          <li>Measured memory use for several concurrent chats; a 512K context setting was found to be unsafe on one machine and was rolled back.</li>
-          <li>Set up a shared model server for a small team, with a rule of one request per person.</li>
-          <li>Lesson: check what is already loaded before starting a model, and ask before stopping running apps.</li>
+          <li>Restructured the single customer table into separate buyer, supplier, exporter and transporter tables, with a migration process for safe schema changes.</li>
+          <li>Added document types in sequence: proforma invoice linked to many purchase orders, purchase invoice, export invoice, and an auto-generated packing list.</li>
+          <li>Added an inventory view with current stock and purchase and sale history, and a shared pricing calculation used across all buyer-facing sheets.</li>
+          <li>Security pass: CSRF protection, security headers, hardened session cookies and login lockout.</li>
         </ul>
       </details>
 
@@ -111,12 +86,6 @@
         </ul>
       </details>
 
-      <details class="log">
-        <summary>Intraday Trading Research</summary>
-        <ul>
-          <li>Added a significance gate to the evaluation code so that weak strategies are rejected automatically.</li>
-        </ul>
-      </details>
     </section>
 
     <section id="certificates" class="section">
