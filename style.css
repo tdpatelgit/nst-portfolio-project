@@ -88,20 +88,21 @@ a:hover { color: var(--accent); }
   z-index: -1;
 }
 
+/* Both circles sit fully inside the hero so none is clipped by its edges. */
 .hero::before {
-  width: 340px;
-  height: 340px;
-  top: -120px;
-  left: -100px;
+  width: 200px;
+  height: 200px;
+  top: 24px;
+  left: 24px;
   background: var(--highlight);
   opacity: 0.55;
 }
 
 .hero::after {
-  width: 220px;
-  height: 220px;
-  bottom: -80px;
-  right: -60px;
+  width: 180px;
+  height: 180px;
+  bottom: 24px;
+  right: 24px;
   background: var(--accent-2);
   opacity: 0.25;
 }
