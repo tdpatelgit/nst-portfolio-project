@@ -262,28 +262,35 @@ main {
 /* ---------- Stat strip (project cards) ---------- */
 .stats {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
-  margin: 14px 0;
+  margin: 18px 0 16px;
 }
 
 .stats div {
-  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 12px 14px;
   border: 2px solid var(--border);
   border-radius: 10px;
   background: var(--bg);
+  text-align: center;
 }
 
 .stats strong {
   display: block;
+  margin-bottom: 4px;
   font-family: var(--display);
-  font-size: 1.6rem;
+  font-size: 1.5rem;
   line-height: 1.1;
   color: var(--accent);
 }
 
 .stats span {
-  font-size: 0.85rem;
+  display: block;
+  font-size: 0.82rem;
+  line-height: 1.35;
   color: var(--muted);
 }
 
@@ -345,6 +352,58 @@ details.log li { margin-bottom: 8px; }
 details.log li::marker { color: var(--accent); }
 
 /* ---------- Certificates ---------- */
+.certs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.cert {
+  margin: 0;
+  background: var(--surface);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.cert a {
+  display: block;
+  aspect-ratio: 4 / 3;
+  background: var(--bg);
+  border-bottom: 2px solid var(--border);
+}
+
+.cert img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 8px;
+}
+
+.cert figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 14px 14px;
+}
+
+.cert figcaption strong {
+  font-family: var(--display);
+  font-size: 0.98rem;
+  line-height: 1.3;
+}
+
+.cert figcaption span {
+  font-size: 0.82rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+/* ---------- Certificates (plain fallback list) ---------- */
 .plain {
   list-style: none;
   padding: 0;
