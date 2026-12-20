@@ -1,17 +1,20 @@
 /* ---------- Tokens ---------- */
+/* Palette: beige and dark grey, with orange and neon blue highlights.
+   Light mode is beige; dark mode is dark grey with beige text. */
 :root {
-  --bg: #f4efe6;
-  --bg-grid: rgba(20, 24, 40, 0.06);
-  --surface: #fffdf8;
-  --text: #161a2b;
-  --muted: #5d6175;
-  --accent: #ff5a36;
-  --accent-2: #3d5afe;
-  --highlight: #ffd23f;
-  --border: #161a2b;
-  --shadow: 6px 6px 0 #161a2b;
-  --tag-bg: #ffd23f;
-  --tag-text: #161a2b;
+  --bg: #e8dfcc;                      /* beige */
+  --bg-grid: rgba(43, 43, 43, 0.07);
+  --surface: #f4eee1;                 /* lighter beige cards */
+  --text: #2b2b2b;                    /* dark grey ink */
+  --muted: #5a554c;
+  --accent: #c4520a;                  /* orange (darkened for text contrast) */
+  --accent-2: #0a8fc4;                /* blue for text on beige (readable) */
+  --info: #07719f;
+  --highlight: #ff8a3d;               /* orange highlight */
+  --border: #2b2b2b;
+  --shadow: 6px 6px 0 #2b2b2b;
+  --tag-bg: #ff8a3d;
+  --tag-text: #1e1e1e;
   --radius: 14px;
   --max: 900px;
   --display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
@@ -20,18 +23,19 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0f1120;
-    --bg-grid: rgba(255, 255, 255, 0.05);
-    --surface: #181b30;
-    --text: #f2f0ea;
-    --muted: #a9aec4;
-    --accent: #ff7a5c;
-    --accent-2: #8fa2ff;
-    --highlight: #ffd23f;
-    --border: #f2f0ea;
-    --shadow: 6px 6px 0 #f2f0ea;
-    --tag-bg: #ffd23f;
-    --tag-text: #161a2b;
+    --bg: #2b2b2b;                    /* dark grey */
+    --bg-grid: rgba(232, 223, 204, 0.06);
+    --surface: #353535;
+    --text: #e8dfcc;                  /* beige ink */
+    --muted: #b1a998;
+    --accent: #ff8a3d;                /* orange */
+    --accent-2: #39f0ff;              /* neon blue */
+    --info: #39f0ff;
+    --highlight: #ff8a3d;
+    --border: #e8dfcc;
+    --shadow: 6px 6px 0 #39f0ff;      /* neon blue glow edge */
+    --tag-bg: #ff8a3d;
+    --tag-text: #1e1e1e;
   }
 }
 
@@ -51,7 +55,7 @@ body {
   background-size: 22px 22px;
 }
 
-::selection { background: var(--highlight); color: #161a2b; }
+::selection { background: var(--highlight); color: #1e1e1e; }
 
 a {
   color: var(--text);
@@ -249,7 +253,7 @@ main {
 .meta {
   font-size: 0.9rem;
   font-weight: 500;
-  color: var(--accent-2);
+  color: var(--info);
 }
 
 .muted { color: var(--muted); }
@@ -293,13 +297,13 @@ details.log summary::before {
   line-height: 20px;
   text-align: center;
   font-weight: 700;
-  color: var(--text);
+  color: #1e1e1e;
   background: var(--highlight);
   border: 2px solid var(--border);
   border-radius: 50%;
 }
 
-details.log[open] summary::before { content: "−"; background: var(--accent); color: #fff; }
+details.log[open] summary::before { content: "−"; background: var(--info); color: #1e1e1e; }
 
 details.log[open] summary { margin-bottom: 10px; }
 
