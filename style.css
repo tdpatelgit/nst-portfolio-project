@@ -46,7 +46,6 @@
   --info: #065c82;
   --highlight: #e8741f;               /* orange highlight */
   --border: #2b2b2b;
-  --shadow: 6px 6px 0 #2b2b2b;
   --tag-bg: #e8741f;
   --tag-text: #1e1e1e;
   --radius: 14px;
@@ -67,7 +66,6 @@
     --info: #5f8e93;
     --highlight: #e8741f;
     --border: #e8dfcc;
-    --shadow: 6px 6px 0 #5f8e93;      /* muted blue edge */
     --tag-bg: #e8741f;
     --tag-text: #1e1e1e;
   }
@@ -97,8 +95,6 @@ a {
   text-decoration-thickness: 3px;
   text-underline-offset: 3px;
 }
-
-a:hover { color: var(--accent); }
 
 :focus-visible {
   outline: 3px solid var(--info);
@@ -193,14 +189,6 @@ a:hover { color: var(--accent); }
   background: var(--surface);
   border: 2px solid var(--border);
   border-radius: 999px;
-  box-shadow: 3px 3px 0 var(--border);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
-}
-
-.links a:hover {
-  color: var(--text);
-  transform: translate(-2px, -2px);
-  box-shadow: 5px 5px 0 var(--border);
 }
 
 /* ---------- Layout ---------- */
@@ -237,19 +225,11 @@ main {
   background: var(--surface);
   border: 2px solid var(--border);
   border-radius: var(--radius);
-  box-shadow: var(--shadow);
   padding: 22px 26px;
   margin-bottom: 26px;
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
-}
-
-.card:hover {
-  transform: translate(-3px, -3px);
-  box-shadow: 9px 9px 0 var(--border);
 }
 
 .card:nth-child(even) { transform: rotate(0.4deg); }
-.card:nth-child(even):hover { transform: translate(-3px, -3px) rotate(0deg); }
 
 .card h3 {
   margin: 0;
@@ -340,10 +320,7 @@ details.log {
   border-radius: var(--radius);
   padding: 16px 22px;
   margin-bottom: 16px;
-  transition: box-shadow 0.15s ease;
 }
-
-details.log[open] { box-shadow: var(--shadow); }
 
 details.log summary {
   position: relative;
@@ -397,7 +374,6 @@ details.log li::marker { color: var(--accent); }
   background: var(--surface);
   border: 2px solid var(--border);
   border-radius: var(--radius);
-  box-shadow: var(--shadow);
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -446,5 +422,4 @@ details.log li::marker { color: var(--accent); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  * { transition: none !important; }
 }
