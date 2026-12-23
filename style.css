@@ -63,11 +63,11 @@
     --text: #e8dfcc;                  /* beige ink */
     --muted: #b1a998;
     --accent: #e8741f;                /* orange */
-    --accent-2: #86e0e8;              /* light blue */
-    --info: #86e0e8;
+    --accent-2: #5f8e93;              /* muted blue */
+    --info: #5f8e93;
     --highlight: #e8741f;
     --border: #e8dfcc;
-    --shadow: 6px 6px 0 #86e0e8;      /* light blue edge */
+    --shadow: 6px 6px 0 #5f8e93;      /* muted blue edge */
     --tag-bg: #e8741f;
     --tag-text: #1e1e1e;
   }
