@@ -42,7 +42,7 @@
   --text: #2b2b2b;                    /* dark grey ink */
   --muted: #5a554c;
   --accent: #a84608;                  /* orange (darkened for text contrast) */
-  --accent-2: #08759f;                /* blue for text on beige (readable) */
+  --accent-2: #86e0e8;                /* light blue, decoration only */
   --info: #065c82;
   --highlight: #e8741f;               /* orange highlight */
   --border: #2b2b2b;
@@ -63,11 +63,11 @@
     --text: #e8dfcc;                  /* beige ink */
     --muted: #b1a998;
     --accent: #e8741f;                /* orange */
-    --accent-2: #22c7d6;              /* neon blue */
-    --info: #22c7d6;
+    --accent-2: #86e0e8;              /* light blue */
+    --info: #86e0e8;
     --highlight: #e8741f;
     --border: #e8dfcc;
-    --shadow: 6px 6px 0 #22c7d6;      /* neon blue glow edge */
+    --shadow: 6px 6px 0 #86e0e8;      /* light blue edge */
     --tag-bg: #e8741f;
     --tag-text: #1e1e1e;
   }
@@ -101,7 +101,7 @@ a {
 a:hover { color: var(--accent); }
 
 :focus-visible {
-  outline: 3px solid var(--accent-2);
+  outline: 3px solid var(--info);
   outline-offset: 3px;
 }
 
@@ -138,7 +138,7 @@ a:hover { color: var(--accent); }
   bottom: 24px;
   right: 24px;
   background: var(--accent-2);
-  opacity: 0.25;
+  opacity: 0.55;
 }
 
 .eyebrow {
